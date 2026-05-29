@@ -1,0 +1,23 @@
+{
+  "name": "game-asset-mcp",
+  "version": "0.3.1-novacode",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:sse": "node src/index.js --sse",
+    "start:https": "node src/index.js --sse --https"
+  },
+  "keywords": ["mcp", "game-assets", "ai", "huggingface", "novacode"],
+  "author": "NovaCode Studio <fork from MubarakHAlketbi>",
+  "license": "MIT",
+  "description": "MCP Server for generating 2D/3D game assets via Hugging Face. NovaCode patch: Node v24 compatible, removed native deps (canvas/sharp).",
+  "dependencies": {
+    "@gradio/client": "^1.13.1",
+    "@huggingface/inference": "^3.5.2",
+    "@modelcontextprotocol/sdk": "^1.7.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "zod": "^3.24.2"
+  }
+}
